@@ -1,0 +1,11 @@
+C:\Users\Usuario\OneDrive\Escritorio\RestauranteApp\Dominio\obj\Debug\net9.0\Dominio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\OneDrive\Escritorio\RestauranteApp\Dominio\obj\Debug\net9.0\Dominio.AssemblyInfoInputs.cache
+C:\Users\Usuario\OneDrive\Escritorio\RestauranteApp\Dominio\obj\Debug\net9.0\Dominio.AssemblyInfo.cs
+C:\Users\Usuario\OneDrive\Escritorio\RestauranteApp\Dominio\obj\Debug\net9.0\Dominio.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\OneDrive\Escritorio\RestauranteApp\Dominio\bin\Debug\net9.0\Dominio.deps.json
+C:\Users\Usuario\OneDrive\Escritorio\RestauranteApp\Dominio\bin\Debug\net9.0\Dominio.dll
+C:\Users\Usuario\OneDrive\Escritorio\RestauranteApp\Dominio\bin\Debug\net9.0\Dominio.pdb
+C:\Users\Usuario\OneDrive\Escritorio\RestauranteApp\Dominio\obj\Debug\net9.0\Dominio.dll
+C:\Users\Usuario\OneDrive\Escritorio\RestauranteApp\Dominio\obj\Debug\net9.0\refint\Dominio.dll
+C:\Users\Usuario\OneDrive\Escritorio\RestauranteApp\Dominio\obj\Debug\net9.0\Dominio.pdb
+C:\Users\Usuario\OneDrive\Escritorio\RestauranteApp\Dominio\obj\Debug\net9.0\ref\Dominio.dll
