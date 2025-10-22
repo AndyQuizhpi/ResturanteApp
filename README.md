@@ -88,22 +88,22 @@ dotnet run --project .\Aplicacion\Aplicacion.csproj</pre>
   ¡Gracias Por Su Compra!
 </pre>
 
-##Pruebas unitarias
+## Pruebas unitarias
 El proyecto incluye pruebas automáticas con xUnit para validar la lógica principal.
 
-###Ejecutar pruebas
+### Ejecutar pruebas
 <pre>dotnet test .\Pruebas\Pruebas.csproj
 </pre>
-##Resultados esperados
+## Resultados esperados
 <pre>Resumen de pruebas: total: 4; con errores: 0; correcto: 4; omitido: 0
 </pre>
-##Métodos probados
+## Métodos probados
 - MesasDisponibles() — verifica que no muestre mesas ya reservadas.
 - CrearReserva() — valida capacidad y estado de mesa.
 - ProcesarPagoYFacturar() — genera facturas con IVA correctamente.
 - Pago.procesar()/reversar() — cambia correctamente los estados de pago.
 
-##Principios POO aplicado
+## Principios POO aplicado
 Concepto  | Implementación
 ------------- | -------------
 Encapsulamiento   | Atributos privados con get/set y validaciones.
@@ -112,7 +112,7 @@ Polimorfismo | Redefinición de métodos como mostrarInfo().
 Clase abstracta  | Persona define estructura base común.
 Interfaz  | IPagoProcesable implementada en Pago.
 
-##Tecnologías usadas
+## Tecnologías usadas
 - C# (.NET 9)
 - xUnit (pruebas unitarias)
 - LINQ (consultas sobre colecciones)
